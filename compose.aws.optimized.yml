@@ -1,0 +1,124 @@
+name: tcc-rendering-aws-optimized
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: tcc
+      POSTGRES_PASSWORD: tcc
+      POSTGRES_DB: tcc_rendering
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tcc -d tcc_rendering"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - postgres-data-aws-optimized:/var/lib/postgresql/data
+
+  api:
+    build:
+      context: .
+    command: >
+      sh -lc "pnpm db:push &&
+      pnpm db:seed &&
+      pnpm --filter @tcc-rendering/api-server start"
+    environment:
+      DATABASE_URL: postgresql://tcc:tcc@db:5432/tcc_rendering?schema=public
+      PORT: "4180"
+      NODE_ENV: production
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "node -e \"fetch('http://127.0.0.1:4180/health').then((r)=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))\""
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  csr:
+    build:
+      context: .
+    command: >
+      sh -lc "NEXT_PUBLIC_TCC_OPTIMIZED=1
+      NEXT_PUBLIC_API_BASE_URL=${TCC_PUBLIC_API_BASE_URL:-http://api.${TCC_PUBLIC_HOST:-18.218.28.241.nip.io}}
+      pnpm --filter @tcc-rendering/csr-next build &&
+      NEXT_PUBLIC_TCC_OPTIMIZED=1
+      NEXT_PUBLIC_API_BASE_URL=${TCC_PUBLIC_API_BASE_URL:-http://api.${TCC_PUBLIC_HOST:-18.218.28.241.nip.io}}
+      pnpm --filter @tcc-rendering/csr-next exec next start --hostname 0.0.0.0 --port 4173"
+    environment:
+      NODE_ENV: production
+      NEXT_TELEMETRY_DISABLED: "1"
+      NEXT_PUBLIC_TCC_OPTIMIZED: "1"
+    depends_on:
+      api:
+        condition: service_healthy
+
+  ssr:
+    build:
+      context: .
+    command: >
+      sh -lc "NEXT_PUBLIC_TCC_OPTIMIZED=1
+      API_INTERNAL_URL=http://api:4180
+      NEXT_PUBLIC_API_BASE_URL=http://api.${TCC_PUBLIC_HOST:-18.218.28.241.nip.io}
+      pnpm --filter @tcc-rendering/ssr-next build &&
+      NEXT_PUBLIC_TCC_OPTIMIZED=1
+      API_INTERNAL_URL=http://api:4180
+      NEXT_PUBLIC_API_BASE_URL=http://api.${TCC_PUBLIC_HOST:-18.218.28.241.nip.io}
+      pnpm --filter @tcc-rendering/ssr-next exec next start --hostname 0.0.0.0 --port 4174"
+    environment:
+      NODE_ENV: production
+      NEXT_TELEMETRY_DISABLED: "1"
+      NEXT_PUBLIC_TCC_OPTIMIZED: "1"
+    depends_on:
+      api:
+        condition: service_healthy
+
+  ssg:
+    build:
+      context: .
+    command: >
+      sh -lc "NEXT_PUBLIC_TCC_OPTIMIZED=1
+      API_INTERNAL_URL=http://api:4180
+      NEXT_PUBLIC_API_BASE_URL=http://api.${TCC_PUBLIC_HOST:-18.218.28.241.nip.io}
+      pnpm --filter @tcc-rendering/ssg-next build &&
+      NEXT_PUBLIC_TCC_OPTIMIZED=1
+      API_INTERNAL_URL=http://api:4180
+      NEXT_PUBLIC_API_BASE_URL=http://api.${TCC_PUBLIC_HOST:-18.218.28.241.nip.io}
+      pnpm --filter @tcc-rendering/ssg-next exec next start --hostname 0.0.0.0 --port 4175"
+    environment:
+      NODE_ENV: production
+      NEXT_TELEMETRY_DISABLED: "1"
+      NEXT_PUBLIC_TCC_OPTIMIZED: "1"
+    depends_on:
+      api:
+        condition: service_healthy
+
+  proxy:
+    image: caddy:2-alpine
+    environment:
+      TCC_PUBLIC_HOST: ${TCC_PUBLIC_HOST:-18.218.28.241.nip.io}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./infra/Caddyfile.aws.optimized:/etc/caddy/Caddyfile:ro
+      - caddy-data-aws-optimized:/data
+      - caddy-config-aws-optimized:/config
+    depends_on:
+      api:
+        condition: service_healthy
+      csr:
+        condition: service_started
+      ssr:
+        condition: service_started
+      ssg:
+        condition: service_started
+
+volumes:
+  postgres-data-aws-optimized:
+  caddy-data-aws-optimized:
+  caddy-config-aws-optimized:

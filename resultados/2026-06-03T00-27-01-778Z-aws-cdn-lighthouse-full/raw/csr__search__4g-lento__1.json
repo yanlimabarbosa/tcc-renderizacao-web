@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-06-03T00:57:27.558Z",
+  "mode": "full",
+  "strategy": "csr",
+  "strategyLabel": "Client-Side Rendering",
+  "page": "search",
+  "pagePath": "/buscar/desempenho",
+  "network": "4g-lento",
+  "networkLabel": "4G lento",
+  "run": 1,
+  "url": "https://d1jk1sq2l1hfr.cloudfront.net/buscar/desempenho",
+  "finalUrl": "https://d1jk1sq2l1hfr.cloudfront.net/buscar/desempenho",
+  "performanceScore": 100,
+  "metrics": {
+    "lcp": 1439.03,
+    "inp": null,
+    "cls": 0,
+    "fcp": 1439.03,
+    "ttfb": 38,
+    "tbt": 0,
+    "bundleSizeKb": 160.28,
+    "transferredKb": 285.86
+  },
+  "resources": {
+    "requestCount": 16,
+    "totalTransferKb": 285.86,
+    "apiRequestCount": 2,
+    "apiTransferKb": 2.52,
+    "jsTransferKb": 156.21,
+    "cssTransferKb": 4.07,
+    "imageTransferKb": 0
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "lighthouseVersion": "13.2.0",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 4,
+      "uploadMbps": 1,
+      "latencyMs": 120,
+      "downloadThroughputKbps": 4096,
+      "uploadThroughputKbps": 1024,
+      "requestLatencyMs": 120,
+      "rttMs": 120,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 20613
+}

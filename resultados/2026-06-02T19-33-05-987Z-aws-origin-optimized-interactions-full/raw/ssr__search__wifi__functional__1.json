@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-06-02T19:48:12.630Z",
+  "mode": "full",
+  "strategy": "ssr",
+  "strategyLabel": "Server-Side Rendering",
+  "page": "search",
+  "pagePath": "/buscar/desempenho",
+  "network": "wifi",
+  "networkLabel": "WiFi",
+  "run": 1,
+  "url": "http://ssr.18.218.28.241.nip.io/buscar/desempenho",
+  "finalUrl": "http://ssr.18.218.28.241.nip.io/noticias/portais-leves-servicos-essenciais",
+  "interactionName": "search-result-navigation",
+  "metrics": {
+    "inp": null,
+    "interactionCompletionMs": 1328
+  },
+  "interaction": {
+    "inp": null,
+    "interactionCount": 0,
+    "eventCount": 0,
+    "worstInteractionId": null,
+    "worstEventName": null,
+    "worstEventDuration": null
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 30,
+      "uploadMbps": 10,
+      "latencyMs": 30,
+      "downloadThroughputBytes": 3932160,
+      "uploadThroughputBytes": 1310720,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 4495
+}

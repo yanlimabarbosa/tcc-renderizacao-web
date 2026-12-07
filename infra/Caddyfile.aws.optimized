@@ -1,0 +1,28 @@
+(optimized_proxy_headers) {
+  encode zstd gzip
+}
+
+http://api.{$TCC_PUBLIC_HOST} {
+  encode zstd gzip
+  reverse_proxy api:4180
+}
+
+https://api.{$TCC_PUBLIC_HOST} {
+  encode zstd gzip
+  reverse_proxy api:4180
+}
+
+http://csr.{$TCC_PUBLIC_HOST} {
+  import optimized_proxy_headers
+  reverse_proxy csr:4173
+}
+
+http://ssr.{$TCC_PUBLIC_HOST} {
+  import optimized_proxy_headers
+  reverse_proxy ssr:4174
+}
+
+http://ssg.{$TCC_PUBLIC_HOST} {
+  import optimized_proxy_headers
+  reverse_proxy ssg:4175
+}

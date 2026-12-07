@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-06-02T01:11:04.097Z",
+  "mode": "full",
+  "strategy": "ssg",
+  "strategyLabel": "Static Site Generation",
+  "page": "home",
+  "pagePath": "/",
+  "network": "3g",
+  "networkLabel": "3G",
+  "run": -1,
+  "url": "http://ssg.18.218.28.241.nip.io/",
+  "finalUrl": "http://ssg.18.218.28.241.nip.io/",
+  "performanceScore": 100,
+  "metrics": {
+    "lcp": 1655.99,
+    "inp": null,
+    "cls": 0,
+    "fcp": 676.81,
+    "ttfb": 142,
+    "tbt": 59.32,
+    "bundleSizeKb": 149.21,
+    "transferredKb": 396.06
+  },
+  "resources": {
+    "requestCount": 17,
+    "totalTransferKb": 396.06,
+    "apiRequestCount": 0,
+    "apiTransferKb": 0,
+    "jsTransferKb": 145.18,
+    "cssTransferKb": 4.03,
+    "imageTransferKb": 120.39
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "lighthouseVersion": "13.2.0",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 1.5,
+      "uploadMbps": 0.75,
+      "latencyMs": 180,
+      "downloadThroughputKbps": 1536,
+      "uploadThroughputKbps": 768,
+      "requestLatencyMs": 180,
+      "rttMs": 180,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 21706
+}

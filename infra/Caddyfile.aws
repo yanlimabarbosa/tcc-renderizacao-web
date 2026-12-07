@@ -1,0 +1,19 @@
+{
+  auto_https off
+}
+
+http://api.{$TCC_PUBLIC_HOST} {
+  reverse_proxy api:4180
+}
+
+http://csr.{$TCC_PUBLIC_HOST} {
+  reverse_proxy csr:4173
+}
+
+http://ssr.{$TCC_PUBLIC_HOST} {
+  reverse_proxy ssr:4174
+}
+
+http://ssg.{$TCC_PUBLIC_HOST} {
+  reverse_proxy ssg:4175
+}

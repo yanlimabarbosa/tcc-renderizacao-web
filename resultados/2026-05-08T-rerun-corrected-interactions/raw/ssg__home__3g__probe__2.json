@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-05-08T06:55:31.042Z",
+  "mode": "full",
+  "strategy": "ssg",
+  "strategyLabel": "Static Site Generation",
+  "page": "home",
+  "pagePath": "/",
+  "network": "3g",
+  "networkLabel": "3G",
+  "run": 2,
+  "url": "http://127.0.0.1:4175/",
+  "finalUrl": "http://127.0.0.1:4175/",
+  "interactionName": "client-interaction-probe",
+  "metrics": {
+    "inp": 16,
+    "interactionCompletionMs": 163
+  },
+  "interaction": {
+    "inp": 16,
+    "interactionCount": 1,
+    "eventCount": 3,
+    "worstInteractionId": 2475,
+    "worstEventName": "click",
+    "worstEventDuration": 16
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 1.5,
+      "uploadMbps": 0.75,
+      "latencyMs": 180,
+      "downloadThroughputBytes": 196608,
+      "uploadThroughputBytes": 98304,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 4637
+}

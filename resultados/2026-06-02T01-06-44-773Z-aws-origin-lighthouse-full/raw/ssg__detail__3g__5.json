@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-06-02T02:44:07.900Z",
+  "mode": "full",
+  "strategy": "ssg",
+  "strategyLabel": "Static Site Generation",
+  "page": "detail",
+  "pagePath": "/noticias/portais-leves-servicos-essenciais",
+  "network": "3g",
+  "networkLabel": "3G",
+  "run": 5,
+  "url": "http://ssg.18.218.28.241.nip.io/noticias/portais-leves-servicos-essenciais",
+  "finalUrl": "http://ssg.18.218.28.241.nip.io/noticias/portais-leves-servicos-essenciais",
+  "performanceScore": 76,
+  "metrics": {
+    "lcp": 4502.06,
+    "inp": null,
+    "cls": 0,
+    "fcp": 3517.19,
+    "ttfb": 141,
+    "tbt": 73.77,
+    "bundleSizeKb": 149.21,
+    "transferredKb": 333.12
+  },
+  "resources": {
+    "requestCount": 16,
+    "totalTransferKb": 333.12,
+    "apiRequestCount": 0,
+    "apiTransferKb": 0,
+    "jsTransferKb": 145.18,
+    "cssTransferKb": 4.03,
+    "imageTransferKb": 58.95
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "lighthouseVersion": "13.2.0",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 1.5,
+      "uploadMbps": 0.75,
+      "latencyMs": 180,
+      "downloadThroughputKbps": 1536,
+      "uploadThroughputKbps": 768,
+      "requestLatencyMs": 180,
+      "rttMs": 180,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 24428
+}

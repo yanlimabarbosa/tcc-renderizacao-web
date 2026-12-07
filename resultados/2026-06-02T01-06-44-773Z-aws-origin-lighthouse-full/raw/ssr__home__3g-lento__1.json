@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-06-02T01:29:31.348Z",
+  "mode": "full",
+  "strategy": "ssr",
+  "strategyLabel": "Server-Side Rendering",
+  "page": "home",
+  "pagePath": "/",
+  "network": "3g-lento",
+  "networkLabel": "3G lento",
+  "run": 1,
+  "url": "http://ssr.18.218.28.241.nip.io/",
+  "finalUrl": "http://ssr.18.218.28.241.nip.io/",
+  "performanceScore": 77,
+  "metrics": {
+    "lcp": 6587.53,
+    "inp": null,
+    "cls": 0,
+    "fcp": 1023.83,
+    "ttfb": 169,
+    "tbt": 60.05,
+    "bundleSizeKb": 149.21,
+    "transferredKb": 573.14
+  },
+  "resources": {
+    "requestCount": 20,
+    "totalTransferKb": 573.14,
+    "apiRequestCount": 0,
+    "apiTransferKb": 0,
+    "jsTransferKb": 145.18,
+    "cssTransferKb": 4.03,
+    "imageTransferKb": 294.56
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "lighthouseVersion": "13.2.0",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 0.4,
+      "uploadMbps": 0.2,
+      "latencyMs": 350,
+      "downloadThroughputKbps": 410,
+      "uploadThroughputKbps": 205,
+      "requestLatencyMs": 350,
+      "rttMs": 350,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 31530
+}

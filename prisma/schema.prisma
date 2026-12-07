@@ -1,0 +1,57 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Author {
+  id        String   @id @default(cuid())
+  name      String
+  slug      String   @unique
+  role      String
+  bio       String   @db.Text
+  news      News[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Category {
+  id          String   @id @default(cuid())
+  name        String
+  slug        String   @unique
+  description String   @db.Text
+  news        News[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model News {
+  id                 String   @id @default(cuid())
+  title              String
+  slug               String   @unique
+  summary            String   @db.Text
+  body               String   @db.Text
+  categoryId         String
+  authorId           String
+  publishedAt        DateTime
+  readingTimeMinutes Int
+  heroImageSrc       String
+  heroImageAlt       String
+  heroImageWidth     Int
+  heroImageHeight    Int
+  heroImageTheme     String
+  tags               String[]
+  priority           Int      @default(0)
+  category           Category @relation(fields: [categoryId], references: [id])
+  author             Author   @relation(fields: [authorId], references: [id])
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  @@index([authorId])
+  @@index([categoryId])
+  @@index([publishedAt])
+  @@index([priority])
+}

@@ -1,0 +1,46 @@
+{
+  "mode": "full",
+  "createdAt": "2026-06-03T02:09:23.873Z",
+  "strategies": [
+    "csr",
+    "ssr",
+    "ssg"
+  ],
+  "pages": [
+    "home",
+    "detail",
+    "search"
+  ],
+  "networks": [
+    "wifi",
+    "4g",
+    "4g-lento",
+    "3g",
+    "3g-lento"
+  ],
+  "interactions": [
+    "probe",
+    "functional"
+  ],
+  "runs": 5,
+  "warmups": 1,
+  "apiHealthUrl": "https://api.18.218.28.241.nip.io/health",
+  "baseUrls": {
+    "csr": "https://d1jk1sq2l1hfr.cloudfront.net",
+    "ssr": "https://d124ln2d5iqnpk.cloudfront.net",
+    "ssg": "https://d2ofdygbcqq4c3.cloudfront.net"
+  },
+  "measurement": "Event Timing API lab interaction collection with duplicated client-side probe",
+  "scenarioOrder": "interleaved-by-page-network-strategy-per-run",
+  "outputDir": "resultados/2026-06-03T02-09-22-668Z-aws-cdn-interactions-full",
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    }
+  }
+}

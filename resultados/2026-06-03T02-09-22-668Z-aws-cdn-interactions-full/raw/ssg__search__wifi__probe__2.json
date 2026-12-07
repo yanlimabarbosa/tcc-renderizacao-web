@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-06-03T02:33:06.484Z",
+  "mode": "full",
+  "strategy": "ssg",
+  "strategyLabel": "Static Site Generation",
+  "page": "search",
+  "pagePath": "/buscar/desempenho",
+  "network": "wifi",
+  "networkLabel": "WiFi",
+  "run": 2,
+  "url": "https://d2ofdygbcqq4c3.cloudfront.net/buscar/desempenho",
+  "finalUrl": "https://d2ofdygbcqq4c3.cloudfront.net/buscar/desempenho",
+  "interactionName": "client-interaction-probe",
+  "metrics": {
+    "inp": null,
+    "interactionCompletionMs": 164
+  },
+  "interaction": {
+    "inp": null,
+    "interactionCount": 0,
+    "eventCount": 0,
+    "worstInteractionId": null,
+    "worstEventName": null,
+    "worstEventDuration": null
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 30,
+      "uploadMbps": 10,
+      "latencyMs": 30,
+      "downloadThroughputBytes": 3932160,
+      "uploadThroughputBytes": 1310720,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 2938
+}

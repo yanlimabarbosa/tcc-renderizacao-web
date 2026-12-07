@@ -1,0 +1,24 @@
+{
+  "createdAt": "2026-06-02T20:24:36.170Z",
+  "strategies": [
+    "csr",
+    "ssr",
+    "ssg"
+  ],
+  "pages": [
+    "home",
+    "detail",
+    "search"
+  ],
+  "requests": 60,
+  "concurrency": 10,
+  "warmups": 5,
+  "apiHealthUrl": "http://api.18.218.28.241.nip.io/health",
+  "baseUrls": {
+    "csr": "http://csr.18.218.28.241.nip.io",
+    "ssr": "http://ssr.18.218.28.241.nip.io",
+    "ssg": "http://ssg.18.218.28.241.nip.io"
+  },
+  "outputDir": "resultados/2026-06-02T20-24-35-064Z-aws-origin-optimized-advantages",
+  "measurement": "Initial HTML content audit and local HTTP load test for practical advantages of CSR, SSR and SSG"
+}

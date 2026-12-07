@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-05-08T05:26:27.665Z",
+  "mode": "full",
+  "strategy": "csr",
+  "strategyLabel": "Client-Side Rendering",
+  "page": "detail",
+  "pagePath": "/noticias/portais-leves-servicos-essenciais",
+  "network": "3g-lento",
+  "networkLabel": "3G lento",
+  "run": 1,
+  "url": "http://127.0.0.1:4173/noticias/portais-leves-servicos-essenciais",
+  "finalUrl": "http://127.0.0.1:4173/noticias/portais-leves-servicos-essenciais",
+  "performanceScore": 69,
+  "metrics": {
+    "lcp": 8645.01,
+    "inp": null,
+    "cls": 0,
+    "fcp": 2547.05,
+    "ttfb": 2,
+    "tbt": 72.47,
+    "bundleSizeKb": 154.34,
+    "transferredKb": 355.51
+  },
+  "resources": {
+    "requestCount": 16,
+    "totalTransferKb": 355.51,
+    "apiRequestCount": 2,
+    "apiTransferKb": 19.31,
+    "jsTransferKb": 150.28,
+    "cssTransferKb": 4.06,
+    "imageTransferKb": 58.98
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "lighthouseVersion": "13.2.0",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 0.4,
+      "uploadMbps": 0.2,
+      "latencyMs": 350,
+      "downloadThroughputKbps": 410,
+      "uploadThroughputKbps": 205,
+      "requestLatencyMs": 350,
+      "rttMs": 350,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 26174
+}

@@ -1,0 +1,2882 @@
+[
+  {
+    "strategy": "csr",
+    "page": "home",
+    "network": "wifi",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 519.99,
+        "median": 505.01,
+        "min": 491.6,
+        "max": 555.63
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 144.99,
+        "median": 144.96,
+        "min": 139.35,
+        "max": 149.58
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 1.4,
+        "median": 1,
+        "min": 1,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 61.24,
+        "median": 55.93,
+        "min": 50.13,
+        "max": 73.67
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 154.34,
+        "median": 154.34,
+        "min": 154.34,
+        "max": 154.34
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 415.35,
+        "median": 415.35,
+        "min": 415.35,
+        "max": 415.35
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "home",
+    "network": "wifi",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 204.59,
+        "median": 195.13,
+        "min": 189.63,
+        "max": 236.01
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 179.37,
+        "median": 167.84,
+        "min": 164.72,
+        "max": 207.38
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 22.2,
+        "median": 23,
+        "min": 20,
+        "max": 23
+      },
+      "tbt": {
+        "count": 5,
+        "average": 63.09,
+        "median": 60.71,
+        "min": 54.48,
+        "max": 77.17
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 399.42,
+        "median": 399.42,
+        "min": 399.42,
+        "max": 399.42
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "home",
+    "network": "wifi",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 253,
+        "median": 213.42,
+        "min": 200.14,
+        "max": 424.18
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 240.42,
+        "median": 199.48,
+        "min": 190.61,
+        "max": 409.71
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2.2,
+        "median": 2,
+        "min": 2,
+        "max": 3
+      },
+      "tbt": {
+        "count": 5,
+        "average": 67.3,
+        "median": 61.73,
+        "min": 56.09,
+        "max": 98.7
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 396.53,
+        "median": 396.53,
+        "min": 396.53,
+        "max": 396.53
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "home",
+    "network": "4g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 928.7,
+        "median": 809.6,
+        "min": 766.39,
+        "max": 1292.81
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 476.67,
+        "median": 242.87,
+        "min": 219.71,
+        "max": 1253.04
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 1.6,
+        "median": 2,
+        "min": 1,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 47.92,
+        "median": 54.04,
+        "min": 0,
+        "max": 78.74
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 154.34,
+        "median": 154.34,
+        "min": 154.34,
+        "max": 154.34
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 415.35,
+        "median": 415.35,
+        "min": 415.35,
+        "max": 415.35
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "home",
+    "network": "4g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 702.14,
+        "median": 389.7,
+        "min": 349.41,
+        "max": 1245.09
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 567.57,
+        "median": 303.7,
+        "min": 244.34,
+        "max": 1225.63
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 23.4,
+        "median": 23,
+        "min": 21,
+        "max": 28
+      },
+      "tbt": {
+        "count": 5,
+        "average": 63.07,
+        "median": 60.9,
+        "min": 0,
+        "max": 131.25
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 399.42,
+        "median": 399.42,
+        "min": 399.42,
+        "max": 399.42
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "home",
+    "network": "4g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 901.31,
+        "median": 1257.91,
+        "min": 348.37,
+        "max": 1289.34
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 766.66,
+        "median": 788.21,
+        "min": 266.69,
+        "max": 1266.79
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 40.51,
+        "median": 55.91,
+        "min": 0,
+        "max": 76.39
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 396.53,
+        "median": 396.53,
+        "min": 396.53,
+        "max": 396.53
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "home",
+    "network": "4g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 2075.9,
+        "median": 2307.35,
+        "min": 1432.8,
+        "max": 2345.31
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 1825.95,
+        "median": 2294.25,
+        "min": 873.99,
+        "max": 2330.66
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 1.8,
+        "median": 2,
+        "min": 1,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 10.21,
+        "median": 0,
+        "min": 0,
+        "max": 51.04
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 154.34,
+        "median": 154.34,
+        "min": 154.34,
+        "max": 154.34
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 415.35,
+        "median": 415.35,
+        "min": 415.35,
+        "max": 415.35
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "home",
+    "network": "4g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 2822.69,
+        "median": 1341.26,
+        "min": 806.09,
+        "max": 8342.35
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2200.25,
+        "median": 1322.77,
+        "min": 349.24,
+        "max": 5724.85
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 27.2,
+        "median": 24,
+        "min": 21,
+        "max": 40
+      },
+      "tbt": {
+        "count": 5,
+        "average": 28.11,
+        "median": 0,
+        "min": 0,
+        "max": 88.46
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 399.42,
+        "median": 399.42,
+        "min": 399.42,
+        "max": 399.42
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "home",
+    "network": "4g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 2050.76,
+        "median": 2294.7,
+        "min": 1028.1,
+        "max": 2336.38
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 1945.63,
+        "median": 2294.7,
+        "min": 502.48,
+        "max": 2336.38
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 21.95,
+        "median": 0,
+        "min": 0,
+        "max": 109.74
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 396.53,
+        "median": 396.53,
+        "min": 396.53,
+        "max": 396.53
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "home",
+    "network": "3g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 3047.63,
+        "median": 3005.71,
+        "min": 2973.11,
+        "max": 3144.17
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 1631.48,
+        "median": 2354.2,
+        "min": 535.27,
+        "max": 2361.22
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 27.25,
+        "median": 0,
+        "min": 0,
+        "max": 69.16
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 154.34,
+        "median": 154.34,
+        "min": 154.34,
+        "max": 154.34
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 415.35,
+        "median": 415.35,
+        "min": 415.35,
+        "max": 415.35
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "home",
+    "network": "3g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 2401.83,
+        "median": 2399.15,
+        "min": 2393.91,
+        "max": 2414.07
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2357.89,
+        "median": 2356.9,
+        "min": 2353.55,
+        "max": 2366.37
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 22.2,
+        "median": 22,
+        "min": 21,
+        "max": 24
+      },
+      "tbt": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 399.42,
+        "median": 399.42,
+        "min": 399.42,
+        "max": 399.42
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "home",
+    "network": "3g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 2401.65,
+        "median": 2399.66,
+        "min": 2394.37,
+        "max": 2412.45
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2361.96,
+        "median": 2361.5,
+        "min": 2355.01,
+        "max": 2369.97
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 1,
+        "max": 3
+      },
+      "tbt": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 396.53,
+        "median": 396.53,
+        "min": 396.53,
+        "max": 396.53
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "home",
+    "network": "3g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 12988.39,
+        "median": 13015.98,
+        "min": 12892.91,
+        "max": 13054.19
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 1998.51,
+        "median": 2535.35,
+        "min": 1178.9,
+        "max": 2545.96
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 1.6,
+        "median": 2,
+        "min": 1,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 65.55,
+        "median": 68.7,
+        "min": 56.1,
+        "max": 76.36
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 154.34,
+        "median": 154.34,
+        "min": 154.34,
+        "max": 154.34
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 589.61,
+        "median": 589.61,
+        "min": 589.61,
+        "max": 589.61
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "home",
+    "network": "3g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 6969.75,
+        "median": 6954.05,
+        "min": 6949.95,
+        "max": 7032.28
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2280.38,
+        "median": 2538.97,
+        "min": 1241.84,
+        "max": 2551.53
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 26.2,
+        "median": 23,
+        "min": 22,
+        "max": 39
+      },
+      "tbt": {
+        "count": 5,
+        "average": 68.29,
+        "median": 62.32,
+        "min": 53.18,
+        "max": 83.49
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 573.69,
+        "median": 573.69,
+        "min": 573.69,
+        "max": 573.69
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "home",
+    "network": "3g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 7018.47,
+        "median": 7015.37,
+        "min": 7012.33,
+        "max": 7028.39
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2011.58,
+        "median": 2534.91,
+        "min": 1208.58,
+        "max": 2554.26
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 60.49,
+        "median": 60.56,
+        "min": 52.15,
+        "max": 66.93
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 570.8,
+        "median": 570.8,
+        "min": 570.8,
+        "max": 570.8
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "detail",
+    "network": "wifi",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 527.4,
+        "median": 504.66,
+        "min": 495.74,
+        "max": 615.73
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 141.53,
+        "median": 143.65,
+        "min": 134.84,
+        "max": 146.37
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2.2,
+        "median": 2,
+        "min": 2,
+        "max": 3
+      },
+      "tbt": {
+        "count": 5,
+        "average": 67.77,
+        "median": 63,
+        "min": 46.39,
+        "max": 102.05
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 154.34,
+        "median": 154.34,
+        "min": 154.34,
+        "max": 154.34
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 355.51,
+        "median": 355.51,
+        "min": 355.51,
+        "max": 355.51
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "detail",
+    "network": "wifi",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 176.21,
+        "median": 173.72,
+        "min": 167.89,
+        "max": 192.98
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 159.08,
+        "median": 157.83,
+        "min": 151.97,
+        "max": 167.91
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 22.6,
+        "median": 23,
+        "min": 20,
+        "max": 24
+      },
+      "tbt": {
+        "count": 5,
+        "average": 59.81,
+        "median": 60.5,
+        "min": 51.55,
+        "max": 68.34
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 335.77,
+        "median": 335.77,
+        "min": 335.77,
+        "max": 335.77
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "detail",
+    "network": "wifi",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 185.25,
+        "median": 182.58,
+        "min": 178.87,
+        "max": 199.27
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 175.9,
+        "median": 174.07,
+        "min": 172.16,
+        "max": 185.47
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 56.45,
+        "median": 55.87,
+        "min": 47.63,
+        "max": 67.58
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 333.55,
+        "median": 333.55,
+        "min": 333.55,
+        "max": 333.55
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "detail",
+    "network": "4g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 769.45,
+        "median": 767.11,
+        "min": 754.41,
+        "max": 790.95
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 224.56,
+        "median": 222.88,
+        "min": 220.9,
+        "max": 232.74
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 56.42,
+        "median": 56.33,
+        "min": 51.83,
+        "max": 63.55
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 154.34,
+        "median": 154.34,
+        "min": 154.34,
+        "max": 154.34
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 355.51,
+        "median": 355.51,
+        "min": 355.51,
+        "max": 355.51
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "detail",
+    "network": "4g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 360.87,
+        "median": 363.61,
+        "min": 343.67,
+        "max": 377.21
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 237.22,
+        "median": 232.59,
+        "min": 227.04,
+        "max": 252.11
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 21.4,
+        "median": 21,
+        "min": 20,
+        "max": 23
+      },
+      "tbt": {
+        "count": 5,
+        "average": 63.12,
+        "median": 61.62,
+        "min": 54.54,
+        "max": 72.31
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 335.77,
+        "median": 335.77,
+        "min": 335.77,
+        "max": 335.77
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "detail",
+    "network": "4g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 536.07,
+        "median": 352.77,
+        "min": 346.82,
+        "max": 1272.05
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 456.51,
+        "median": 256.92,
+        "min": 253.33,
+        "max": 1254.94
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 52.66,
+        "median": 63.67,
+        "min": 0,
+        "max": 76.92
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 333.55,
+        "median": 333.55,
+        "min": 333.55,
+        "max": 333.55
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "detail",
+    "network": "4g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 2317.56,
+        "median": 2310.98,
+        "min": 2306.36,
+        "max": 2347.06
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2304.43,
+        "median": 2298.14,
+        "min": 2293.63,
+        "max": 2334.72
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 154.34,
+        "median": 154.34,
+        "min": 154.34,
+        "max": 154.34
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 355.51,
+        "median": 355.51,
+        "min": 355.51,
+        "max": 355.51
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "detail",
+    "network": "4g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 1722.12,
+        "median": 1346.82,
+        "min": 1321.37,
+        "max": 2306.76
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 1712.2,
+        "median": 1329.52,
+        "min": 1304.58,
+        "max": 2306.76
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 22.6,
+        "median": 23,
+        "min": 21,
+        "max": 24
+      },
+      "tbt": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 335.77,
+        "median": 335.77,
+        "min": 335.77,
+        "max": 335.77
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "detail",
+    "network": "4g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 2312.54,
+        "median": 2311.56,
+        "min": 2298.6,
+        "max": 2335.24
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2312.54,
+        "median": 2311.56,
+        "min": 2298.6,
+        "max": 2335.24
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 333.55,
+        "median": 333.55,
+        "min": 333.55,
+        "max": 333.55
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "detail",
+    "network": "3g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 2801.6,
+        "median": 2804.4,
+        "min": 2767.59,
+        "max": 2834.77
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2356.82,
+        "median": 2355.61,
+        "min": 2352.63,
+        "max": 2362.17
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 154.34,
+        "median": 154.34,
+        "min": 154.34,
+        "max": 154.34
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 355.51,
+        "median": 355.51,
+        "min": 355.51,
+        "max": 355.51
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "detail",
+    "network": "3g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 2377.9,
+        "median": 2378.28,
+        "min": 2370.16,
+        "max": 2386.83
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2360.75,
+        "median": 2362.88,
+        "min": 2352.1,
+        "max": 2367.22
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 23.2,
+        "median": 24,
+        "min": 21,
+        "max": 26
+      },
+      "tbt": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 335.77,
+        "median": 335.77,
+        "min": 335.77,
+        "max": 335.77
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "detail",
+    "network": "3g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 2383.09,
+        "median": 2382.25,
+        "min": 2370.56,
+        "max": 2392.98
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2365.94,
+        "median": 2366.08,
+        "min": 2355.23,
+        "max": 2373.06
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 333.55,
+        "median": 333.55,
+        "min": 333.55,
+        "max": 333.55
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "detail",
+    "network": "3g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 8620.12,
+        "median": 8625.42,
+        "min": 8588.7,
+        "max": 8652.09
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2542,
+        "median": 2542.67,
+        "min": 2534.2,
+        "max": 2547.21
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 62.85,
+        "median": 62.44,
+        "min": 48.93,
+        "max": 72.52
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 154.34,
+        "median": 154.34,
+        "min": 154.34,
+        "max": 154.34
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 355.51,
+        "median": 355.51,
+        "min": 355.51,
+        "max": 355.51
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "detail",
+    "network": "3g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 6585.6,
+        "median": 6583.34,
+        "min": 6580.38,
+        "max": 6592.18
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2232.23,
+        "median": 2543.62,
+        "min": 985.06,
+        "max": 2546.53
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 21.6,
+        "median": 21,
+        "min": 20,
+        "max": 23
+      },
+      "tbt": {
+        "count": 5,
+        "average": 58.73,
+        "median": 60.02,
+        "min": 50.5,
+        "max": 66.52
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 335.77,
+        "median": 335.77,
+        "min": 335.77,
+        "max": 335.77
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "detail",
+    "network": "3g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 6588.07,
+        "median": 6585.79,
+        "min": 6583.85,
+        "max": 6593.97
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 1463.67,
+        "median": 1192.09,
+        "min": 1186.62,
+        "max": 2543.76
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 56.61,
+        "median": 53.71,
+        "min": 48.93,
+        "max": 66.72
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 333.55,
+        "median": 333.55,
+        "min": 333.55,
+        "max": 333.55
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "search",
+    "network": "wifi",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 147.32,
+        "median": 147.69,
+        "min": 140.14,
+        "max": 155.95
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 147.32,
+        "median": 147.69,
+        "min": 140.14,
+        "max": 155.95
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 1.8,
+        "median": 2,
+        "min": 1,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 60.24,
+        "median": 54.53,
+        "min": 50.82,
+        "max": 83.95
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 154.34,
+        "median": 154.34,
+        "min": 154.34,
+        "max": 154.34
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 288.63,
+        "median": 288.63,
+        "min": 288.63,
+        "max": 288.63
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "search",
+    "network": "wifi",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 145.72,
+        "median": 146.32,
+        "min": 140.46,
+        "max": 150.59
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 145.72,
+        "median": 146.32,
+        "min": 140.46,
+        "max": 150.59
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 22.4,
+        "median": 22,
+        "min": 21,
+        "max": 26
+      },
+      "tbt": {
+        "count": 5,
+        "average": 59.69,
+        "median": 58.62,
+        "min": 51.08,
+        "max": 68.36
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 275.54,
+        "median": 275.54,
+        "min": 275.54,
+        "max": 275.54
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "search",
+    "network": "wifi",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 166.04,
+        "median": 163.85,
+        "min": 160.04,
+        "max": 172.46
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 166.04,
+        "median": 163.85,
+        "min": 160.04,
+        "max": 172.46
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 64.74,
+        "median": 68.53,
+        "min": 51.5,
+        "max": 73.37
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 274.18,
+        "median": 274.18,
+        "min": 274.18,
+        "max": 274.18
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "search",
+    "network": "4g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 427.98,
+        "median": 224.54,
+        "min": 217.39,
+        "max": 1240.56
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 424.91,
+        "median": 224.54,
+        "min": 217.39,
+        "max": 1225.19
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 43.69,
+        "median": 53.23,
+        "min": 0,
+        "max": 56.91
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 154.34,
+        "median": 154.34,
+        "min": 154.34,
+        "max": 154.34
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 288.63,
+        "median": 288.63,
+        "min": 288.63,
+        "max": 288.63
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "search",
+    "network": "4g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 830,
+        "median": 1224.58,
+        "min": 231.23,
+        "max": 1229.3
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 830,
+        "median": 1224.58,
+        "min": 231.23,
+        "max": 1229.3
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 22.4,
+        "median": 22,
+        "min": 21,
+        "max": 25
+      },
+      "tbt": {
+        "count": 5,
+        "average": 28.86,
+        "median": 0,
+        "min": 0,
+        "max": 72.93
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 275.54,
+        "median": 275.54,
+        "min": 275.54,
+        "max": 275.54
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "search",
+    "network": "4g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 640.02,
+        "median": 250.71,
+        "min": 236.47,
+        "max": 1242.38
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 640.02,
+        "median": 250.71,
+        "min": 236.47,
+        "max": 1242.38
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 35.57,
+        "median": 53.98,
+        "min": 0,
+        "max": 65.51
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 274.18,
+        "median": 274.18,
+        "min": 274.18,
+        "max": 274.18
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "search",
+    "network": "4g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 1703.02,
+        "median": 1329.24,
+        "min": 1289.61,
+        "max": 2306.02
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 1703.02,
+        "median": 1329.24,
+        "min": 1289.61,
+        "max": 2306.02
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 154.34,
+        "median": 154.34,
+        "min": 154.34,
+        "max": 154.34
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 288.63,
+        "median": 288.63,
+        "min": 288.63,
+        "max": 288.63
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "search",
+    "network": "4g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 1904.77,
+        "median": 2298.04,
+        "min": 1302.58,
+        "max": 2304.26
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 1904.77,
+        "median": 2298.04,
+        "min": 1302.58,
+        "max": 2304.26
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 23,
+        "median": 23,
+        "min": 21,
+        "max": 25
+      },
+      "tbt": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 275.54,
+        "median": 275.54,
+        "min": 275.54,
+        "max": 275.54
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "search",
+    "network": "4g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 1712.91,
+        "median": 1331.45,
+        "min": 1307.77,
+        "max": 2301.87
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 1712.91,
+        "median": 1331.45,
+        "min": 1307.77,
+        "max": 2301.87
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 274.18,
+        "median": 274.18,
+        "min": 274.18,
+        "max": 274.18
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "search",
+    "network": "3g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 2385.73,
+        "median": 2385.23,
+        "min": 2373.76,
+        "max": 2397.01
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2360.79,
+        "median": 2360.9,
+        "min": 2348.93,
+        "max": 2368.73
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 154.34,
+        "median": 154.34,
+        "min": 154.34,
+        "max": 154.34
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 288.63,
+        "median": 288.63,
+        "min": 288.63,
+        "max": 288.63
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "search",
+    "network": "3g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 2358.88,
+        "median": 2360.38,
+        "min": 2352.41,
+        "max": 2364.54
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2358.88,
+        "median": 2360.38,
+        "min": 2352.41,
+        "max": 2364.54
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 23.2,
+        "median": 23,
+        "min": 19,
+        "max": 27
+      },
+      "tbt": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 275.54,
+        "median": 275.54,
+        "min": 275.54,
+        "max": 275.54
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "search",
+    "network": "3g",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 2358.29,
+        "median": 2357.36,
+        "min": 2353.45,
+        "max": 2365.16
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2358.29,
+        "median": 2357.36,
+        "min": 2353.45,
+        "max": 2365.16
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 274.18,
+        "median": 274.18,
+        "min": 274.18,
+        "max": 274.18
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "search",
+    "network": "3g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 2248.32,
+        "median": 2544.08,
+        "min": 1057.46,
+        "max": 2552.88
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2248.32,
+        "median": 2544.08,
+        "min": 1057.46,
+        "max": 2552.88
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 73.83,
+        "median": 58.9,
+        "min": 53.59,
+        "max": 118.12
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 154.34,
+        "median": 154.34,
+        "min": 154.34,
+        "max": 154.34
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 288.63,
+        "median": 288.63,
+        "min": 288.63,
+        "max": 288.63
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "search",
+    "network": "3g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 1275.16,
+        "median": 1370.63,
+        "min": 965.42,
+        "max": 1536.33
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 1275.16,
+        "median": 1370.63,
+        "min": 965.42,
+        "max": 1536.33
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 22.4,
+        "median": 22,
+        "min": 20,
+        "max": 26
+      },
+      "tbt": {
+        "count": 5,
+        "average": 59.65,
+        "median": 60.86,
+        "min": 52.92,
+        "max": 64.91
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 275.54,
+        "median": 275.54,
+        "min": 275.54,
+        "max": 275.54
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "search",
+    "network": "3g-lento",
+    "runs": 5,
+    "metrics": {
+      "lcp": {
+        "count": 5,
+        "average": 2052.17,
+        "median": 2526.74,
+        "min": 1145.81,
+        "max": 2546.72
+      },
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "cls": {
+        "count": 5,
+        "average": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fcp": {
+        "count": 5,
+        "average": 2052.17,
+        "median": 2526.74,
+        "min": 1145.81,
+        "max": 2546.72
+      },
+      "ttfb": {
+        "count": 5,
+        "average": 2,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "tbt": {
+        "count": 5,
+        "average": 60.6,
+        "median": 60.79,
+        "min": 48.93,
+        "max": 74.17
+      },
+      "bundleSizeKb": {
+        "count": 5,
+        "average": 149.43,
+        "median": 149.43,
+        "min": 149.43,
+        "max": 149.43
+      },
+      "transferredKb": {
+        "count": 5,
+        "average": 274.18,
+        "median": 274.18,
+        "min": 274.18,
+        "max": 274.18
+      }
+    }
+  }
+]

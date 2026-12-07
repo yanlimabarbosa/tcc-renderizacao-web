@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-06-03T02:27:30.263Z",
+  "mode": "full",
+  "strategy": "ssr",
+  "strategyLabel": "Server-Side Rendering",
+  "page": "home",
+  "pagePath": "/",
+  "network": "4g",
+  "networkLabel": "4G",
+  "run": 2,
+  "url": "https://d124ln2d5iqnpk.cloudfront.net/",
+  "finalUrl": "https://d124ln2d5iqnpk.cloudfront.net/categoria/economia-digital",
+  "interactionName": "category-filter",
+  "metrics": {
+    "inp": null,
+    "interactionCompletionMs": 1164
+  },
+  "interaction": {
+    "inp": null,
+    "interactionCount": 0,
+    "eventCount": 0,
+    "worstInteractionId": null,
+    "worstEventName": null,
+    "worstEventDuration": null
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 10,
+      "uploadMbps": 3,
+      "latencyMs": 70,
+      "downloadThroughputBytes": 1310720,
+      "uploadThroughputBytes": 393216,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 4801
+}

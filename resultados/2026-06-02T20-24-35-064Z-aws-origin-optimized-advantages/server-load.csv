@@ -1,0 +1,10 @@
+timestamp,strategy,page,url,requests,concurrency,successCount,failureCount,bytesAverageKb,responseAverageMs,responseMedianMs,responseP95Ms,responseP99Ms,responseMinMs,responseMaxMs
+2026-06-02T20:24:39.706Z,csr,home,http://csr.18.218.28.241.nip.io/,60,10,60,0,7.7,208.23,143.78,610.2,880,140.91,880
+2026-06-02T20:24:41.343Z,csr,detail,http://csr.18.218.28.241.nip.io/noticias/portais-leves-servicos-essenciais,60,10,60,0,8.82,150.38,147.59,170.9,173.22,142.57,173.22
+2026-06-02T20:24:42.973Z,csr,search,http://csr.18.218.28.241.nip.io/buscar/desempenho,60,10,60,0,8.75,149.82,150.29,156.43,157.91,141.05,157.91
+2026-06-02T20:24:46.258Z,ssr,home,http://ssr.18.218.28.241.nip.io/,60,10,60,0,43.15,299.98,221.1,862.17,878.33,153.41,878.33
+2026-06-02T20:24:48.977Z,ssr,detail,http://ssr.18.218.28.241.nip.io/noticias/portais-leves-servicos-essenciais,60,10,60,0,26.91,285.08,269.32,404.05,474.47,153.34,474.47
+2026-06-02T20:24:51.313Z,ssr,search,http://ssr.18.218.28.241.nip.io/buscar/desempenho,60,10,60,0,23.49,257.98,242.64,363.41,365.81,154.01,365.81
+2026-06-02T20:24:53.355Z,ssg,home,http://ssg.18.218.28.241.nip.io/,60,10,60,0,43.16,180.34,143.43,400.58,476.38,140.68,476.38
+2026-06-02T20:24:54.970Z,ssg,detail,http://ssg.18.218.28.241.nip.io/noticias/portais-leves-servicos-essenciais,60,10,60,0,26.95,149.6,150.84,153.47,156.86,142.48,156.86
+2026-06-02T20:24:56.604Z,ssg,search,http://ssg.18.218.28.241.nip.io/buscar/desempenho,60,10,60,0,23.59,153,152.61,158.74,159.71,141.24,159.71

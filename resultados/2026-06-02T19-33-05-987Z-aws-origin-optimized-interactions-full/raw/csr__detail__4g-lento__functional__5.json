@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-06-02T20:19:48.143Z",
+  "mode": "full",
+  "strategy": "csr",
+  "strategyLabel": "Client-Side Rendering",
+  "page": "detail",
+  "pagePath": "/noticias/portais-leves-servicos-essenciais",
+  "network": "4g-lento",
+  "networkLabel": "4G lento",
+  "run": 5,
+  "url": "http://csr.18.218.28.241.nip.io/noticias/portais-leves-servicos-essenciais",
+  "finalUrl": "http://csr.18.218.28.241.nip.io/",
+  "interactionName": "detail-to-home-navigation",
+  "metrics": {
+    "inp": 32,
+    "interactionCompletionMs": 436
+  },
+  "interaction": {
+    "inp": 32,
+    "interactionCount": 1,
+    "eventCount": 3,
+    "worstInteractionId": 7638,
+    "worstEventName": "pointerdown",
+    "worstEventDuration": 32
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 4,
+      "uploadMbps": 1,
+      "latencyMs": 120,
+      "downloadThroughputBytes": 524288,
+      "uploadThroughputBytes": 131072,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 4264
+}

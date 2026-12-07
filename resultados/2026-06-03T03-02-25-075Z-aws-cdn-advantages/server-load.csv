@@ -1,0 +1,10 @@
+timestamp,strategy,page,url,requests,concurrency,successCount,failureCount,bytesAverageKb,responseAverageMs,responseMedianMs,responseP95Ms,responseP99Ms,responseMinMs,responseMaxMs
+2026-06-03T03:02:28.613Z,csr,home,https://d1jk1sq2l1hfr.cloudfront.net/,60,10,60,0,7.7,60.04,45.37,146.28,148.84,44.19,148.84
+2026-06-03T03:02:29.137Z,csr,detail,https://d1jk1sq2l1hfr.cloudfront.net/noticias/portais-leves-servicos-essenciais,60,10,60,0,8.82,49.61,49.19,52.67,54.79,46.9,54.79
+2026-06-03T03:02:29.651Z,csr,search,https://d1jk1sq2l1hfr.cloudfront.net/buscar/desempenho,60,10,60,0,8.75,47.23,46.94,51.08,52.37,43.94,52.37
+2026-06-03T03:02:36.005Z,ssr,home,https://d124ln2d5iqnpk.cloudfront.net/,60,10,60,0,43.06,483.89,400.31,898.94,928.72,238.82,928.72
+2026-06-03T03:02:40.402Z,ssr,detail,https://d124ln2d5iqnpk.cloudfront.net/noticias/portais-leves-servicos-essenciais,60,10,60,0,26.82,373.54,393.2,559.79,577.14,228.24,577.14
+2026-06-03T03:02:44.874Z,ssr,search,https://d124ln2d5iqnpk.cloudfront.net/buscar/desempenho,60,10,60,0,23.4,362.98,393.05,486.59,663.23,227.63,663.23
+2026-06-03T03:02:45.650Z,ssg,home,https://d2ofdygbcqq4c3.cloudfront.net/,60,10,60,0,43.16,63.48,50.35,141.11,145.16,46.31,145.16
+2026-06-03T03:02:46.186Z,ssg,detail,https://d2ofdygbcqq4c3.cloudfront.net/noticias/portais-leves-servicos-essenciais,60,10,60,0,26.95,50.47,50.36,52.33,53.21,47.9,53.21
+2026-06-03T03:02:46.711Z,ssg,search,https://d2ofdygbcqq4c3.cloudfront.net/buscar/desempenho,60,10,60,0,23.59,48.94,49.04,50.7,51.65,44.42,51.65

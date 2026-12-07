@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-06-02T20:16:00.160Z",
+  "mode": "full",
+  "strategy": "csr",
+  "strategyLabel": "Client-Side Rendering",
+  "page": "home",
+  "pagePath": "/",
+  "network": "wifi",
+  "networkLabel": "WiFi",
+  "run": 5,
+  "url": "http://csr.18.218.28.241.nip.io/",
+  "finalUrl": "http://csr.18.218.28.241.nip.io/",
+  "interactionName": "client-interaction-probe",
+  "metrics": {
+    "inp": null,
+    "interactionCompletionMs": 165
+  },
+  "interaction": {
+    "inp": null,
+    "interactionCount": 0,
+    "eventCount": 0,
+    "worstInteractionId": null,
+    "worstEventName": null,
+    "worstEventDuration": null
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 30,
+      "uploadMbps": 10,
+      "latencyMs": 30,
+      "downloadThroughputBytes": 3932160,
+      "uploadThroughputBytes": 1310720,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 5019
+}

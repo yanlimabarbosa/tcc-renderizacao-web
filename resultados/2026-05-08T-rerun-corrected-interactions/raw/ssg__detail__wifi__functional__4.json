@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-05-08T07:12:03.453Z",
+  "mode": "full",
+  "strategy": "ssg",
+  "strategyLabel": "Static Site Generation",
+  "page": "detail",
+  "pagePath": "/noticias/portais-leves-servicos-essenciais",
+  "network": "wifi",
+  "networkLabel": "WiFi",
+  "run": 4,
+  "url": "http://127.0.0.1:4175/noticias/portais-leves-servicos-essenciais",
+  "finalUrl": "http://127.0.0.1:4175/",
+  "interactionName": "detail-to-home-navigation",
+  "metrics": {
+    "inp": 24,
+    "interactionCompletionMs": 473
+  },
+  "interaction": {
+    "inp": 24,
+    "interactionCount": 1,
+    "eventCount": 3,
+    "worstInteractionId": 7390,
+    "worstEventName": "click",
+    "worstEventDuration": 24
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 30,
+      "uploadMbps": 10,
+      "latencyMs": 30,
+      "downloadThroughputBytes": 3932160,
+      "uploadThroughputBytes": 1310720,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 2891
+}

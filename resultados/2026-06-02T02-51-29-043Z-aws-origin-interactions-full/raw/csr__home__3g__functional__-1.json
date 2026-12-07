@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-06-02T02:52:56.153Z",
+  "mode": "full",
+  "strategy": "csr",
+  "strategyLabel": "Client-Side Rendering",
+  "page": "home",
+  "pagePath": "/",
+  "network": "3g",
+  "networkLabel": "3G",
+  "run": -1,
+  "url": "http://csr.18.218.28.241.nip.io/",
+  "finalUrl": "http://csr.18.218.28.241.nip.io/categoria/economia-digital",
+  "interactionName": "category-filter",
+  "metrics": {
+    "inp": 32,
+    "interactionCompletionMs": 702
+  },
+  "interaction": {
+    "inp": 32,
+    "interactionCount": 1,
+    "eventCount": 3,
+    "worstInteractionId": 4920,
+    "worstEventName": "click",
+    "worstEventDuration": 32
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 1.5,
+      "uploadMbps": 0.75,
+      "latencyMs": 180,
+      "downloadThroughputBytes": 196608,
+      "uploadThroughputBytes": 98304,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 5889
+}

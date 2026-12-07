@@ -1,0 +1,24 @@
+{
+  "createdAt": "2026-06-03T03:02:26.548Z",
+  "strategies": [
+    "csr",
+    "ssr",
+    "ssg"
+  ],
+  "pages": [
+    "home",
+    "detail",
+    "search"
+  ],
+  "requests": 60,
+  "concurrency": 10,
+  "warmups": 5,
+  "apiHealthUrl": "https://api.18.218.28.241.nip.io/health",
+  "baseUrls": {
+    "csr": "https://d1jk1sq2l1hfr.cloudfront.net",
+    "ssr": "https://d124ln2d5iqnpk.cloudfront.net",
+    "ssg": "https://d2ofdygbcqq4c3.cloudfront.net"
+  },
+  "outputDir": "resultados/2026-06-03T03-02-25-075Z-aws-cdn-advantages",
+  "measurement": "Initial HTML content audit and local HTTP load test for practical advantages of CSR, SSR and SSG"
+}

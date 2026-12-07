@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-06-02T03:21:15.822Z",
+  "mode": "full",
+  "strategy": "ssg",
+  "strategyLabel": "Static Site Generation",
+  "page": "detail",
+  "pagePath": "/noticias/portais-leves-servicos-essenciais",
+  "network": "4g",
+  "networkLabel": "4G",
+  "run": 3,
+  "url": "http://ssg.18.218.28.241.nip.io/noticias/portais-leves-servicos-essenciais",
+  "finalUrl": "http://ssg.18.218.28.241.nip.io/",
+  "interactionName": "detail-to-home-navigation",
+  "metrics": {
+    "inp": 32,
+    "interactionCompletionMs": 1293
+  },
+  "interaction": {
+    "inp": 32,
+    "interactionCount": 1,
+    "eventCount": 3,
+    "worstInteractionId": 1654,
+    "worstEventName": "click",
+    "worstEventDuration": 32
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 10,
+      "uploadMbps": 3,
+      "latencyMs": 70,
+      "downloadThroughputBytes": 1310720,
+      "uploadThroughputBytes": 393216,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 4416
+}

@@ -1,0 +1,2072 @@
+[
+  {
+    "strategy": "csr",
+    "page": "home",
+    "network": "wifi",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 163.4,
+        "median": 164,
+        "min": 162,
+        "max": 164
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "home",
+    "network": "wifi",
+    "interactionName": "category-filter",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 32,
+        "median": 32,
+        "min": 32,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 440.2,
+        "median": 441,
+        "min": 435,
+        "max": 442
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "home",
+    "network": "wifi",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 22.4,
+        "median": 16,
+        "min": 16,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 389.8,
+        "median": 164,
+        "min": 162,
+        "max": 733
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "home",
+    "network": "wifi",
+    "interactionName": "category-filter",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 3,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 1114.8,
+        "median": 1125,
+        "min": 946,
+        "max": 1203
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "home",
+    "network": "wifi",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 2,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 162.6,
+        "median": 162,
+        "min": 161,
+        "max": 164
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "home",
+    "network": "wifi",
+    "interactionName": "category-filter",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 33.6,
+        "median": 32,
+        "min": 32,
+        "max": 40
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 487.6,
+        "median": 487,
+        "min": 481,
+        "max": 495
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "home",
+    "network": "4g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 2,
+        "average": 20,
+        "median": 20,
+        "min": 16,
+        "max": 24
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 163.8,
+        "median": 164,
+        "min": 162,
+        "max": 166
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "home",
+    "network": "4g",
+    "interactionName": "category-filter",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 32,
+        "median": 32,
+        "min": 32,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 441.6,
+        "median": 441,
+        "min": 439,
+        "max": 445
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "home",
+    "network": "4g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 4,
+        "average": 32,
+        "median": 32,
+        "min": 32,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 436.2,
+        "median": 409,
+        "min": 163,
+        "max": 625
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "home",
+    "network": "4g",
+    "interactionName": "category-filter",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 4,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 1105,
+        "median": 1164,
+        "min": 958,
+        "max": 1255
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "home",
+    "network": "4g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 4,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 162.8,
+        "median": 162,
+        "min": 161,
+        "max": 166
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "home",
+    "network": "4g",
+    "interactionName": "category-filter",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 4,
+        "average": 32,
+        "median": 32,
+        "min": 32,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 538.2,
+        "median": 516,
+        "min": 513,
+        "max": 624
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "home",
+    "network": "4g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 3,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 162.6,
+        "median": 163,
+        "min": 161,
+        "max": 164
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "home",
+    "network": "4g-lento",
+    "interactionName": "category-filter",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 35.2,
+        "median": 32,
+        "min": 32,
+        "max": 40
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 443.2,
+        "median": 443,
+        "min": 439,
+        "max": 449
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "home",
+    "network": "4g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 165.8,
+        "median": 165,
+        "min": 164,
+        "max": 169
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "home",
+    "network": "4g-lento",
+    "interactionName": "category-filter",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 2,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 722,
+        "median": 678,
+        "min": 668,
+        "max": 847
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "home",
+    "network": "4g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 28.8,
+        "median": 32,
+        "min": 16,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 861.8,
+        "median": 866,
+        "min": 845,
+        "max": 872
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "home",
+    "network": "4g-lento",
+    "interactionName": "category-filter",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 33.6,
+        "median": 32,
+        "min": 32,
+        "max": 40
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 990.6,
+        "median": 1250,
+        "min": 573,
+        "max": 1279
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "home",
+    "network": "3g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 17.6,
+        "median": 16,
+        "min": 16,
+        "max": 24
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 164,
+        "median": 163,
+        "min": 162,
+        "max": 168
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "home",
+    "network": "3g",
+    "interactionName": "category-filter",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 35.2,
+        "median": 32,
+        "min": 32,
+        "max": 40
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 442.6,
+        "median": 441,
+        "min": 440,
+        "max": 448
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "home",
+    "network": "3g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 4,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 165.4,
+        "median": 165,
+        "min": 163,
+        "max": 170
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "home",
+    "network": "3g",
+    "interactionName": "category-filter",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 3,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 757.8,
+        "median": 826,
+        "min": 621,
+        "max": 850
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "home",
+    "network": "3g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 171.4,
+        "median": 173,
+        "min": 166,
+        "max": 176
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "home",
+    "network": "3g",
+    "interactionName": "category-filter",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 4,
+        "average": 32,
+        "median": 32,
+        "min": 32,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 641,
+        "median": 642,
+        "min": 633,
+        "max": 648
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "home",
+    "network": "3g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 3,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 164.8,
+        "median": 163,
+        "min": 163,
+        "max": 172
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "home",
+    "network": "3g-lento",
+    "interactionName": "category-filter",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 32,
+        "median": 32,
+        "min": 32,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 694.6,
+        "median": 693,
+        "min": 687,
+        "max": 705
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "home",
+    "network": "3g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 164.8,
+        "median": 166,
+        "min": 163,
+        "max": 166
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "home",
+    "network": "3g-lento",
+    "interactionName": "category-filter",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 830.8,
+        "median": 826,
+        "min": 798,
+        "max": 874
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "home",
+    "network": "3g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 3,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 166.2,
+        "median": 165,
+        "min": 164,
+        "max": 172
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "home",
+    "network": "3g-lento",
+    "interactionName": "category-filter",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 4,
+        "average": 32,
+        "median": 32,
+        "min": 32,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 808.6,
+        "median": 808,
+        "min": 800,
+        "max": 820
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "detail",
+    "network": "wifi",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 1,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 163,
+        "median": 163,
+        "min": 162,
+        "max": 164
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "detail",
+    "network": "wifi",
+    "interactionName": "detail-to-home-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 30.4,
+        "median": 32,
+        "min": 24,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 436.8,
+        "median": 436,
+        "min": 434,
+        "max": 442
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "detail",
+    "network": "wifi",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 4,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 166.2,
+        "median": 167,
+        "min": 163,
+        "max": 168
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "detail",
+    "network": "wifi",
+    "interactionName": "detail-to-home-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 922,
+        "median": 991,
+        "min": 662,
+        "max": 1115
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "detail",
+    "network": "wifi",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 3,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 164.2,
+        "median": 164,
+        "min": 162,
+        "max": 166
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "detail",
+    "network": "wifi",
+    "interactionName": "detail-to-home-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 3,
+        "average": 24,
+        "median": 24,
+        "min": 16,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 519,
+        "median": 487,
+        "min": 480,
+        "max": 611
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "detail",
+    "network": "4g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 164.4,
+        "median": 164,
+        "min": 163,
+        "max": 166
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "detail",
+    "network": "4g",
+    "interactionName": "detail-to-home-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 48,
+        "median": 32,
+        "min": 24,
+        "max": 120
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 438.8,
+        "median": 439,
+        "min": 435,
+        "max": 443
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "detail",
+    "network": "4g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 4,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 215.6,
+        "median": 165,
+        "min": 163,
+        "max": 420
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "detail",
+    "network": "4g",
+    "interactionName": "detail-to-home-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 1,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 856.6,
+        "median": 829,
+        "min": 667,
+        "max": 1029
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "detail",
+    "network": "4g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 19.2,
+        "median": 16,
+        "min": 16,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 180.6,
+        "median": 168,
+        "min": 165,
+        "max": 230
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "detail",
+    "network": "4g",
+    "interactionName": "detail-to-home-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 4,
+        "average": 22,
+        "median": 24,
+        "min": 16,
+        "max": 24
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 540.4,
+        "median": 519,
+        "min": 509,
+        "max": 616
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "detail",
+    "network": "4g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 4,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 164.4,
+        "median": 164,
+        "min": 162,
+        "max": 167
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "detail",
+    "network": "4g-lento",
+    "interactionName": "detail-to-home-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 32,
+        "median": 32,
+        "min": 32,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 435.6,
+        "median": 436,
+        "min": 431,
+        "max": 438
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "detail",
+    "network": "4g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 164.4,
+        "median": 164,
+        "min": 162,
+        "max": 167
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "detail",
+    "network": "4g-lento",
+    "interactionName": "detail-to-home-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 2,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 657.2,
+        "median": 668,
+        "min": 613,
+        "max": 670
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "detail",
+    "network": "4g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 432.8,
+        "median": 180,
+        "min": 165,
+        "max": 834
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "detail",
+    "network": "4g-lento",
+    "interactionName": "detail-to-home-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 30.4,
+        "median": 32,
+        "min": 24,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 695.4,
+        "median": 565,
+        "min": 564,
+        "max": 1211
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "detail",
+    "network": "3g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 4,
+        "average": 18,
+        "median": 16,
+        "min": 16,
+        "max": 24
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 163.4,
+        "median": 164,
+        "min": 162,
+        "max": 165
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "detail",
+    "network": "3g",
+    "interactionName": "detail-to-home-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 46.4,
+        "median": 32,
+        "min": 24,
+        "max": 120
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 438.6,
+        "median": 436,
+        "min": 432,
+        "max": 453
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "detail",
+    "network": "3g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 3,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 164.8,
+        "median": 165,
+        "min": 163,
+        "max": 166
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "detail",
+    "network": "3g",
+    "interactionName": "detail-to-home-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 1,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 659.6,
+        "median": 660,
+        "min": 623,
+        "max": 690
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "detail",
+    "network": "3g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 172,
+        "median": 171,
+        "min": 167,
+        "max": 179
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "detail",
+    "network": "3g",
+    "interactionName": "detail-to-home-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 24,
+        "median": 24,
+        "min": 24,
+        "max": 24
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 633.2,
+        "median": 635,
+        "min": 627,
+        "max": 638
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "detail",
+    "network": "3g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 1,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 162.8,
+        "median": 163,
+        "min": 160,
+        "max": 165
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "detail",
+    "network": "3g-lento",
+    "interactionName": "detail-to-home-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 30.4,
+        "median": 32,
+        "min": 24,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 685.8,
+        "median": 686,
+        "min": 683,
+        "max": 688
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "detail",
+    "network": "3g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 165.6,
+        "median": 166,
+        "min": 164,
+        "max": 166
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "detail",
+    "network": "3g-lento",
+    "interactionName": "detail-to-home-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 1,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 816.6,
+        "median": 802,
+        "min": 785,
+        "max": 859
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "detail",
+    "network": "3g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 1,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 165.2,
+        "median": 166,
+        "min": 163,
+        "max": 166
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "detail",
+    "network": "3g-lento",
+    "interactionName": "detail-to-home-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 2,
+        "average": 24,
+        "median": 24,
+        "min": 24,
+        "max": 24
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 801,
+        "median": 799,
+        "min": 795,
+        "max": 810
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "search",
+    "network": "wifi",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 1,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 163.4,
+        "median": 163,
+        "min": 163,
+        "max": 164
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "search",
+    "network": "wifi",
+    "interactionName": "search-result-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 30.4,
+        "median": 32,
+        "min": 24,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 440.6,
+        "median": 441,
+        "min": 435,
+        "max": 443
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "search",
+    "network": "wifi",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 2,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 166.8,
+        "median": 168,
+        "min": 164,
+        "max": 170
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "search",
+    "network": "wifi",
+    "interactionName": "search-result-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 914,
+        "median": 1003,
+        "min": 671,
+        "max": 1149
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "search",
+    "network": "wifi",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 2,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 163.4,
+        "median": 163,
+        "min": 163,
+        "max": 164
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "search",
+    "network": "wifi",
+    "interactionName": "search-result-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 22.4,
+        "median": 24,
+        "min": 16,
+        "max": 24
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 485,
+        "median": 485,
+        "min": 477,
+        "max": 490
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "search",
+    "network": "4g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 2,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 163.4,
+        "median": 163,
+        "min": 162,
+        "max": 166
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "search",
+    "network": "4g",
+    "interactionName": "search-result-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 28.8,
+        "median": 32,
+        "min": 24,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 437.2,
+        "median": 438,
+        "min": 434,
+        "max": 440
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "search",
+    "network": "4g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 19.2,
+        "median": 16,
+        "min": 16,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 367.4,
+        "median": 423,
+        "min": 166,
+        "max": 426
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "search",
+    "network": "4g",
+    "interactionName": "search-result-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 918.4,
+        "median": 980,
+        "min": 750,
+        "max": 1055
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "search",
+    "network": "4g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 1,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 164.8,
+        "median": 165,
+        "min": 162,
+        "max": 166
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "search",
+    "network": "4g",
+    "interactionName": "search-result-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 19.2,
+        "median": 16,
+        "min": 16,
+        "max": 24
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 516,
+        "median": 515,
+        "min": 511,
+        "max": 521
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "search",
+    "network": "4g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 2,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 163.6,
+        "median": 163,
+        "min": 163,
+        "max": 165
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "search",
+    "network": "4g-lento",
+    "interactionName": "search-result-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 30.4,
+        "median": 24,
+        "min": 24,
+        "max": 48
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 443.6,
+        "median": 436,
+        "min": 434,
+        "max": 473
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "search",
+    "network": "4g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 3,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 168.2,
+        "median": 166,
+        "min": 165,
+        "max": 177
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "search",
+    "network": "4g-lento",
+    "interactionName": "search-result-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 1,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 691.4,
+        "median": 677,
+        "min": 610,
+        "max": 822
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "search",
+    "network": "4g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 3,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 308.4,
+        "median": 168,
+        "min": 163,
+        "max": 869
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "search",
+    "network": "4g-lento",
+    "interactionName": "search-result-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 4,
+        "average": 30,
+        "median": 32,
+        "min": 24,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 708.4,
+        "median": 566,
+        "min": 561,
+        "max": 1286
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "search",
+    "network": "3g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 2,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 163.2,
+        "median": 164,
+        "min": 162,
+        "max": 164
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "search",
+    "network": "3g",
+    "interactionName": "search-result-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 28.8,
+        "median": 32,
+        "min": 24,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 437.4,
+        "median": 437,
+        "min": 435,
+        "max": 440
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "search",
+    "network": "3g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 2,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 163.8,
+        "median": 164,
+        "min": 162,
+        "max": 167
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "search",
+    "network": "3g",
+    "interactionName": "search-result-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 2,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 696.2,
+        "median": 672,
+        "min": 616,
+        "max": 847
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "search",
+    "network": "3g",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 173.6,
+        "median": 175,
+        "min": 166,
+        "max": 181
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "search",
+    "network": "3g",
+    "interactionName": "search-result-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 20.8,
+        "median": 24,
+        "min": 16,
+        "max": 24
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 631.2,
+        "median": 633,
+        "min": 627,
+        "max": 635
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "search",
+    "network": "3g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 1,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 164.8,
+        "median": 165,
+        "min": 162,
+        "max": 167
+      }
+    }
+  },
+  {
+    "strategy": "csr",
+    "page": "search",
+    "network": "3g-lento",
+    "interactionName": "search-result-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 28.8,
+        "median": 32,
+        "min": 24,
+        "max": 32
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 690.2,
+        "median": 691,
+        "min": 688,
+        "max": 693
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "search",
+    "network": "3g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 5,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 163.8,
+        "median": 164,
+        "min": 163,
+        "max": 165
+      }
+    }
+  },
+  {
+    "strategy": "ssr",
+    "page": "search",
+    "network": "3g-lento",
+    "interactionName": "search-result-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 3,
+        "average": 16,
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 825.2,
+        "median": 839,
+        "min": 794,
+        "max": 847
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "search",
+    "network": "3g-lento",
+    "interactionName": "client-interaction-probe",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 0,
+        "average": null,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 166.4,
+        "median": 167,
+        "min": 164,
+        "max": 169
+      }
+    }
+  },
+  {
+    "strategy": "ssg",
+    "page": "search",
+    "network": "3g-lento",
+    "interactionName": "search-result-navigation",
+    "runs": 5,
+    "metrics": {
+      "inp": {
+        "count": 4,
+        "average": 22,
+        "median": 24,
+        "min": 16,
+        "max": 24
+      },
+      "interactionCompletionMs": {
+        "count": 5,
+        "average": 797.6,
+        "median": 798,
+        "min": 796,
+        "max": 799
+      }
+    }
+  }
+]

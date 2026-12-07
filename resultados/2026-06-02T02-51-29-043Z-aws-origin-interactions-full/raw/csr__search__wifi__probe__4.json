@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-06-02T03:31:46.544Z",
+  "mode": "full",
+  "strategy": "csr",
+  "strategyLabel": "Client-Side Rendering",
+  "page": "search",
+  "pagePath": "/buscar/desempenho",
+  "network": "wifi",
+  "networkLabel": "WiFi",
+  "run": 4,
+  "url": "http://csr.18.218.28.241.nip.io/buscar/desempenho",
+  "finalUrl": "http://csr.18.218.28.241.nip.io/buscar/desempenho",
+  "interactionName": "client-interaction-probe",
+  "metrics": {
+    "inp": 16,
+    "interactionCompletionMs": 445
+  },
+  "interaction": {
+    "inp": 16,
+    "interactionCount": 1,
+    "eventCount": 3,
+    "worstInteractionId": 9151,
+    "worstEventName": "click",
+    "worstEventDuration": 16
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 30,
+      "uploadMbps": 10,
+      "latencyMs": 30,
+      "downloadThroughputBytes": 3932160,
+      "uploadThroughputBytes": 1310720,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 3994
+}

@@ -1,0 +1,19 @@
+{
+  "createdAt": "2026-05-08T07:24:07.995Z",
+  "strategies": [
+    "csr",
+    "ssr",
+    "ssg"
+  ],
+  "pages": [
+    "home",
+    "detail",
+    "search"
+  ],
+  "requests": 60,
+  "concurrency": 10,
+  "warmups": 5,
+  "apiHealthUrl": "http://127.0.0.1:4180/health",
+  "outputDir": "resultados/2026-05-08T-rerun-corrected-advantages",
+  "measurement": "Initial HTML content audit and local HTTP load test for practical advantages of CSR, SSR and SSG"
+}

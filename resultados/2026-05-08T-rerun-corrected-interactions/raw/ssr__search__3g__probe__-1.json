@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-05-08T06:45:36.902Z",
+  "mode": "full",
+  "strategy": "ssr",
+  "strategyLabel": "Server-Side Rendering",
+  "page": "search",
+  "pagePath": "/buscar/desempenho",
+  "network": "3g",
+  "networkLabel": "3G",
+  "run": -1,
+  "url": "http://127.0.0.1:4174/buscar/desempenho",
+  "finalUrl": "http://127.0.0.1:4174/buscar/desempenho",
+  "interactionName": "client-interaction-probe",
+  "metrics": {
+    "inp": 16,
+    "interactionCompletionMs": 180
+  },
+  "interaction": {
+    "inp": 16,
+    "interactionCount": 1,
+    "eventCount": 1,
+    "worstInteractionId": 6805,
+    "worstEventName": "pointerdown",
+    "worstEventDuration": 16
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 1.5,
+      "uploadMbps": 0.75,
+      "latencyMs": 180,
+      "downloadThroughputBytes": 196608,
+      "uploadThroughputBytes": 98304,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 4139
+}

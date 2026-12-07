@@ -1,0 +1,10 @@
+node_modules
+generated
+resultados
+**/.next
+**/dist
+**/coverage
+**/*.tsbuildinfo
+.env
+.env.*
+!.env.example

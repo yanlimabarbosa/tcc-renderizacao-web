@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-06-02T20:22:23.181Z",
+  "mode": "full",
+  "strategy": "csr",
+  "strategyLabel": "Client-Side Rendering",
+  "page": "search",
+  "pagePath": "/buscar/desempenho",
+  "network": "4g-lento",
+  "networkLabel": "4G lento",
+  "run": 5,
+  "url": "http://csr.18.218.28.241.nip.io/buscar/desempenho",
+  "finalUrl": "http://csr.18.218.28.241.nip.io/buscar/desempenho",
+  "interactionName": "client-interaction-probe",
+  "metrics": {
+    "inp": null,
+    "interactionCompletionMs": 163
+  },
+  "interaction": {
+    "inp": null,
+    "interactionCount": 0,
+    "eventCount": 0,
+    "worstInteractionId": null,
+    "worstEventName": null,
+    "worstEventDuration": null
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 4,
+      "uploadMbps": 1,
+      "latencyMs": 120,
+      "downloadThroughputBytes": 524288,
+      "uploadThroughputBytes": 131072,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 4155
+}

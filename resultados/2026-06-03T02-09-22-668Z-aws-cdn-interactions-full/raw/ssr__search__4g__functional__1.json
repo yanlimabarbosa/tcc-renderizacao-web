@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-06-03T02:24:36.403Z",
+  "mode": "full",
+  "strategy": "ssr",
+  "strategyLabel": "Server-Side Rendering",
+  "page": "search",
+  "pagePath": "/buscar/desempenho",
+  "network": "4g",
+  "networkLabel": "4G",
+  "run": 1,
+  "url": "https://d124ln2d5iqnpk.cloudfront.net/buscar/desempenho",
+  "finalUrl": "https://d124ln2d5iqnpk.cloudfront.net/noticias/portais-leves-servicos-essenciais",
+  "interactionName": "search-result-navigation",
+  "metrics": {
+    "inp": null,
+    "interactionCompletionMs": 750
+  },
+  "interaction": {
+    "inp": null,
+    "interactionCount": 0,
+    "eventCount": 0,
+    "worstInteractionId": null,
+    "worstEventName": null,
+    "worstEventDuration": null
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 10,
+      "uploadMbps": 3,
+      "latencyMs": 70,
+      "downloadThroughputBytes": 1310720,
+      "uploadThroughputBytes": 393216,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 4025
+}

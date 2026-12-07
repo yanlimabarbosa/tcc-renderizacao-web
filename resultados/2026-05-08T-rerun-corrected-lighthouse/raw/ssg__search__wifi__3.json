@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-05-08T06:01:04.937Z",
+  "mode": "full",
+  "strategy": "ssg",
+  "strategyLabel": "Static Site Generation",
+  "page": "search",
+  "pagePath": "/buscar/desempenho",
+  "network": "wifi",
+  "networkLabel": "WiFi",
+  "run": 3,
+  "url": "http://127.0.0.1:4175/buscar/desempenho",
+  "finalUrl": "http://127.0.0.1:4175/buscar/desempenho",
+  "performanceScore": 100,
+  "metrics": {
+    "lcp": 163.55,
+    "inp": null,
+    "cls": 0,
+    "fcp": 163.55,
+    "ttfb": 2,
+    "tbt": 60.14,
+    "bundleSizeKb": 149.43,
+    "transferredKb": 274.18
+  },
+  "resources": {
+    "requestCount": 13,
+    "totalTransferKb": 274.18,
+    "apiRequestCount": 0,
+    "apiTransferKb": 0,
+    "jsTransferKb": 145.37,
+    "cssTransferKb": 4.06,
+    "imageTransferKb": 0
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "lighthouseVersion": "13.2.0",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 30,
+      "uploadMbps": 10,
+      "latencyMs": 30,
+      "downloadThroughputKbps": 30720,
+      "uploadThroughputKbps": 10240,
+      "requestLatencyMs": 30,
+      "rttMs": 30,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 19164
+}

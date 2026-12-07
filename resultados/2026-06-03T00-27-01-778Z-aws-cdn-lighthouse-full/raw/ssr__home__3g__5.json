@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-06-03T01:55:11.827Z",
+  "mode": "full",
+  "strategy": "ssr",
+  "strategyLabel": "Server-Side Rendering",
+  "page": "home",
+  "pagePath": "/",
+  "network": "3g",
+  "networkLabel": "3G",
+  "run": 5,
+  "url": "https://d124ln2d5iqnpk.cloudfront.net/",
+  "finalUrl": "https://d124ln2d5iqnpk.cloudfront.net/",
+  "performanceScore": 100,
+  "metrics": {
+    "lcp": 1318.12,
+    "inp": null,
+    "cls": 0,
+    "fcp": 1318.12,
+    "ttfb": 306,
+    "tbt": 55.64,
+    "bundleSizeKb": 540.07,
+    "transferredKb": 709.99
+  },
+  "resources": {
+    "requestCount": 16,
+    "totalTransferKb": 709.99,
+    "apiRequestCount": 0,
+    "apiTransferKb": 0,
+    "jsTransferKb": 522.03,
+    "cssTransferKb": 18.04,
+    "imageTransferKb": 0.05
+  },
+  "environment": {
+    "nodeVersion": "v22.17.1",
+    "chromeVersion": "Google Chrome 147.0.7727.55",
+    "lighthouseVersion": "13.2.0",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75
+    },
+    "throttling": {
+      "downloadMbps": 1.5,
+      "uploadMbps": 0.75,
+      "latencyMs": 180,
+      "downloadThroughputKbps": 1536,
+      "uploadThroughputKbps": 768,
+      "requestLatencyMs": 180,
+      "rttMs": 180,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "durationMs": 23482
+}
